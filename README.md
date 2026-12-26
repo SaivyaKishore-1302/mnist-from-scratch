@@ -140,6 +140,14 @@ jupyter notebook mnist_from_scratch.ipynb
 
 The MNIST dataset (about 50 MB) downloads automatically through scikit-learn on the first run.
 
+## Sample Prediction
+![Sample Prediction:](pred.png)
+
+
+## Example of a prediction error
+
+
+![Error when trying to detect 5:](error.png)
 
 
 ## Acknowledgements
