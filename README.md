@@ -21,15 +21,10 @@ The network follows the same structure as the one in the videos:
 
 
 | Layer | Neurons | Role |
-
 |---|---|---|
-
 | Input | 784 | One per pixel of a 28×28 image |
-
 | Hidden 1 | 16 | Sigmoid activation |
-
 | Hidden 2 | 16 | Sigmoid activation |
-
 | Output | 10 | Softmax: one probability per digit |
 
 
