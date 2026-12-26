@@ -1,4 +1,4 @@
-\# Handwritten Digit Recognition from Scratch
+# Handwritten Digit Recognition from Scratch
 
 
 
